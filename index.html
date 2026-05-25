@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Ingeniería Multimedia</title>
+    <style>
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #0f172a;
+            color: #e2e8f0;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 60px;
+            border-bottom: 1px solid #1e293b;
+            padding-bottom: 40px;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            color: #f8fafc;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            color: #38bdf8;
+            font-weight: 500;
+        }
+
+        .intro {
+            background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+            border: 1px solid #334155;
+            padding: 25px;
+            border-radius: 12px;
+            margin-bottom: 50px;
+        }
+
+        .intro p {
+            margin: 0;
+            font-size: 1.1rem;
+            color: #94a3b8;
+        }
+
+        .projects-title {
+            font-size: 1.8rem;
+            color: #f8fafc;
+            margin-bottom: 30px;
+            border-left: 4px solid #38bdf8;
+            padding-left: 15px;
+        }
+
+        .project-card {
+            background-color: #1e293b;
+            border: 1px solid #334155;
+            border-radius: 12px;
+            padding: 30px;
+            margin-bottom: 40px;
+            transition: transform 0.2s, border-color 0.2s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-2px);
+            border-color: #38bdf8;
+        }
+
+        .project-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            flex-wrap: wrap;
+            margin-bottom: 15px;
+            gap: 10px;
+        }
+
+        .project-title {
+            font-size: 1.5rem;
+            color: #f8fafc;
+            margin: 0;
+        }
+
+        .project-role {
+            font-size: 0.95rem;
+            background-color: #0369a1;
+            color: #e0f2fe;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-weight: 600;
+        }
+
+        .tech-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 20px;
+        }
+
+        .tech-tag {
+            font-size: 0.85rem;
+            background-color: #0f172a;
+            color: #94a3b8;
+            padding: 4px 10px;
+            border-radius: 6px;
+            border: 1px solid #334155;
+        }
+
+        .project-description {
+            color: #cbd5e1;
+            margin-bottom: 20px;
+        }
+
+        .project-section-title {
+            font-size: 1rem;
+            color: #38bdf8;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            margin-top: 20px;
+            margin-bottom: 5px;
+            font-weight: 700;
+        }
+
+        .project-bullet-list {
+            margin: 0;
+            padding-left: 20px;
+            color: #94a3b8;
+            margin-bottom: 20px;
+        }
+
+        .project-bullet-list li {
+            margin-bottom: 6px;
+        }
+
+        .project-debt {
+            background-color: #18181b;
+            border-left: 3px solid #f59e0b;
+            padding: 12px 16px;
+            border-radius: 0 8px 8px 0;
+            color: #d4d4d8;
+            font-style: italic;
+            font-size: 0.95rem;
+            margin-bottom: 25px;
+        }
+
+        .btn-github {
+            display: inline-flex;
+            align-items: center;
+            background-color: #24292e;
+            color: #ffffff;
+            padding: 10px 20px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: background-color 0.2s;
+            border: 1px solid #444c56;
+        }
+
+        .btn-github:hover {
+            background-color: #2f363d;
+            border-color: #768390;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 60px;
+            color: #64748b;
+            font-size: 0.9rem;
+            border-top: 1px solid #1e293b;
+            padding-top: 30px;
+        }
+
+        @media (max-width: 600px) {
+            .project-header {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .project-role {
+                align-self: flex-start;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Pablo Juárez Peydró</h1>
+            <p>Estudiante de 3º de Ingeniería Multimedia | Universidad de Alicante</p>
+        </header>
+
+        <section class="intro">
+            <p>
+                ¡Hola! Soy estudiante de Ingeniería Multimedia enfocado en el desarrollo de software interactivo,
+                plataformas web y videojuegos. Actualmente buscando realizar mis prácticas extracurriculares de verano
+                para aportar soluciones tecnológicas eficaces y seguir evolucionando en entornos de producción reales.
+            </p>
+        </section>
+
+        <h2 class="projects-title">Proyectos Destacados</h2>
+
+        <div class="project-card">
+            <div class="project-header">
+                <h3 class="project-title">Sotanitapp</h3>
+                <span class="project-role">Fullstack / Frontend Developer</span>
+            </div>
+            <div class="tech-tags">
+                <span class="tech-tag">React Native</span>
+                <span class="tech-tag">Expo</span>
+                <span class="tech-tag">MongoDB</span>
+                <span class="tech-tag">Cloudinary</span>
+            </div>
+            <p class="project-description">
+                Aplicación móvil interactiva de microvídeos inspirada en el flujo dinámico de TikTok, pero enfocada
+                exclusivamente en clips de vídeo deportivos y contenido humorístico de fútbol.
+            </p>
+
+            <div class="project-section-title">Aporte Clave y Arquitectura</div>
+            <ul class="project-bullet-list">
+                <li>Integración e implementación de subida y almacenamiento optimizado de archivos multimedia masivos
+                    mediante <strong>Cloudinary</strong>.</li>
+                <li>Conexión de la interfaz móvil híbrida con bases de datos no relacionales usando
+                    <strong>MongoDB</strong> para lograr un feed ágil.</li>
+                <li>Consumo e integración de APIs avanzadas de terceros encargadas del procesamiento automático de
+                    imagen y segmentación/eliminación de fondos en fotos de perfil.</li>
+            </ul>
+
+            <a href="https://github.com/asier4theWin/Sotanita.git" target="_blank" class="btn-github">Ver Código en
+                GitHub</a>
+            <a href="https://sotanita.vercel.app" target="_blank" class="btn-github">Ver Aplicacion desplegada</a>
+        </div>
+
+        <div class="project-card">
+            <div class="project-header">
+                <h3 class="project-title">Pacto de Gasolina</h3>
+                <span class="project-role">Game Programmer</span>
+            </div>
+            <div class="tech-tags">
+                <span class="tech-tag">C++</span>
+                <span class="tech-tag">POO</span>
+                <span class="tech-tag">Git Organizacional</span>
+                <span class="tech-tag">Game Loop</span>
+            </div>
+            <p class="project-description">
+                Videojuego arcade de carreras en 2D con perspectiva de juego cenital/lateral, desarrollado de manera
+                grupal bajo metodologías ágiles cooperativas dentro de la Escuela Politécnica Superior de la UA.
+            </p>
+
+            <div class="project-section-title">Aporte Clave y Arquitectura</div>
+            <ul class="project-bullet-list">
+                <li>Programación orientada a objetos a bajo nivel garantizando un control riguroso de la memoria, bucles
+                    optimizados y rendimiento gráfico nativo en C++.</li>
+                <li>Diseño y desarrollo del bucle principal de juego (Game Loop), manejo de físicas bidimensionales y
+                    cálculo matemático de colisiones eficientes.</li>
+                <li>Colaboración activa en control de versiones avanzado, gestionando ramas y resolución de conflictos
+                    mediante la organización oficial de la EPS en GitHub.</li>
+            </ul>
+
+            <a href="https://github.com/UA-EPS-GIM-FV-2026/proyecto-abp-grupo_10.git" target="_blank"
+                class="btn-github">Ver Código en GitHub</a>
+        </div>
+
+        <div class="project-card">
+            <div class="project-header">
+                <h3 class="project-title">Neural-Play</h3>
+                <span class="project-role">Backend / Software Developer</span>
+            </div>
+            <div class="tech-tags">
+                <span class="tech-tag">C#</span>
+                <span class="tech-tag">.NET</span>
+                <span class="tech-tag">Bases de Datos</span>
+                <span class="tech-tag">Arquitectura Web</span>
+            </div>
+            <p class="project-description">
+                Plataforma interactiva y red social tradicional orientada a la creación de comunidades de gaming,
+                permitiendo a los usuarios conectar, compartir estadísticas de partidas y coordinar eventos multijugador
+                en tiempo real.
+            </p>
+
+            <div class="project-section-title">Aporte Clave y Arquitectura</div>
+            <ul class="project-bullet-list">
+                <li>Uso intensivo y dominio del ecosistema .NET corporativo, una de las arquitecturas de backend más
+                    solicitadas para el desarrollo de herramientas y servidores en la industria del videojuego.</li>
+                <li>Diseño de la capa de persistencia de datos y estructuración de relaciones complejas para perfiles de
+                    usuario, posts comunitarios e interacciones sociales.</li>
+            </ul>
+
+            <a href="https://github.com/Pablo99JP/DSM-NeuralPlay.git" target="_blank" class="btn-github">Ver Código en
+                GitHub</a>
+        </div>
+
+        <footer>
+            <p>&copy; 2026 - Diseñado para procesos de selección y prácticas en GGTech Entertainment</p>
+        </footer>
+    </div>
+
+</body>
+
+</html>
